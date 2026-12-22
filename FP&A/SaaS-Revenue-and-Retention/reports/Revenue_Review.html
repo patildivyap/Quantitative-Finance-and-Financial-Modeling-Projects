@@ -1,0 +1,373 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Divya Pradip Patil"><meta name="owner" content="Divya Pradip Patil">
+    <title>Pineworth Cloud | September revenue review</title>
+    <style>/* Author and portfolio owner - Divya Pradip Patil */
+* {box-sizing:border-box}
+body {font:15px/1.42 "Segoe UI",Arial,sans-serif; color:#14334b; margin:0; background:#f4f6f6; font-variant-numeric:tabular-nums}
+main {max-width:1180px; margin:0 auto; padding:22px 32px}
+header, nav, .sum, .line, .pair, h2 {display:flex; align-items:center; justify-content:space-between}
+header {color:#006968; font-weight:700; font-size:12px; letter-spacing:1.6px; border-top:4px solid; padding-top:13px}
+header span {color:#50667a; letter-spacing:1px}
+h1 {font:normal 39px Georgia,serif; margin:12px 0 15px; letter-spacing:-1px}
+input {position:absolute; width:1px; height:1px; opacity:0}
+nav {justify-content:flex-start; gap:5px; flex-wrap:wrap}
+nav label {padding:7px 19px; border:1px solid #c8d7d9; border-radius:20px; cursor:pointer; font-size:14px; font-weight:600}
+nav label:hover {background:#dfefec}
+.panel {display:none}
+.metrics {display:grid; grid-template-columns:repeat(4,1fr); margin:18px 0 0; background:#e0edeb; border-top:1px solid #90b8b4}
+.metrics div {font-weight:600; font-size:14px; padding:16px 20px 17px}
+strong {display:block; font-size:31px; line-height:1.45; letter-spacing:-1px}
+small,p,footer {color:#516878; font-size:13.5px; font-weight:400}
+.pair {gap:14px; align-items:stretch; margin-top:14px}
+article {flex:1; background:white; border:1px solid #d8e2e4; padding:17px 23px}
+h2 {font-size:19px; letter-spacing:-.3px; margin:0}
+h2 span {color:#006c6b; font-weight:500; font-size:15px}
+p {margin:4px 0 10px}
+svg {display:block; width:100%; max-height:210px; font:12px "Segoe UI",Arial; fill:#486174}
+.legend b, .pos {color:#006c6b}
+.legend em {font-style:normal; color:#93530d}
+.neg {color:#ac4137}
+.driver {display:grid; grid-template-columns:104px auto 96px; column-gap:10px; align-items:center; height:39px; font-size:14px}
+.track {background:#f1f5f6; position:relative; height:15px}
+.track:before {content:""; position:absolute; left:50%; width:1px; background:#83929c; top:-4px; bottom:-4px}
+i {position:absolute; height:100%; background:currentColor}
+i.neg {right:50%} i.pos {left:50%}
+b {text-align:right; font-weight:600}
+.line {font-size:14px; padding:4px 0}
+.sum {margin:8px 0 4px; border-top:1px solid #b8c9d1; font-weight:600; padding:9px 0 0}
+.queue {margin-top:14px}
+.scroll {overflow-x:auto}
+table {border-collapse:collapse; width:100%; font-size:14px}
+td,th {padding:7px 10px; text-align:right; border-bottom:1px solid #d8e2e4; white-space:nowrap}
+td:nth-child(-n+2),th:nth-child(-n+2) {text-align:left}
+th {background:#edf4f5; font-weight:600}
+summary {padding:12px 0; cursor:pointer; color:#006c6b; font-weight:600; font-size:14px}
+footer {margin-top:16px; padding:8px 0}
+@media(max-width:900px) {
+ main {padding:14px} header,.pair {display:block}
+ .metrics {grid-template-columns:1fr 1fr}
+ article {margin-bottom:14px} h1 {font-size:32px}
+}
+@media(max-width:515px) {
+ .metrics div, article {padding:12px}
+ strong {font-size:21px} .driver {grid-template-columns:94px auto 83px; font-size:13px}
+ .line,.sum {font-size:13px; gap:4px} nav label {padding:6px 10px}
+}
+@media print {
+ body {background:#fff} main {padding:0}
+ article,.metrics,.pair {break-inside:avoid}
+ summary {display:none} nav label {padding:4px 10px}
+}
+#s0:checked ~ .p0 {display:block}#s0:checked ~ nav label[for=s0] {background:#12334a;color:white}#s0:focus-visible ~ nav label[for=s0] {outline:3px solid #b7762d}#s1:checked ~ .p1 {display:block}#s1:checked ~ nav label[for=s1] {background:#12334a;color:white}#s1:focus-visible ~ nav label[for=s1] {outline:3px solid #b7762d}#s2:checked ~ .p2 {display:block}#s2:checked ~ nav label[for=s2] {background:#12334a;color:white}#s2:focus-visible ~ nav label[for=s2] {outline:3px solid #b7762d}#s3:checked ~ .p3 {display:block}#s3:checked ~ nav label[for=s3] {background:#12334a;color:white}#s3:focus-visible ~ nav label[for=s3] {outline:3px solid #b7762d}</style></head><body>
+    <main><header><div>PINEWORTH CLOUD &nbsp; / &nbsp; FINANCIAL PLANNING &amp; ANALYSIS</div>
+    <span>SEPTEMBER 2026 &nbsp; | &nbsp; SIMULATED DATA</span></header>
+    <h1>Revenue and retention review</h1><input type="radio" name="view" id="s0" checked><input type="radio" name="view" id="s1" ><input type="radio" name="view" id="s2" ><input type="radio" name="view" id="s3" >
+    <nav aria-label="Select segment"><label for="s0">Portfolio</label><label for="s1">Enterprise</label><label for="s2">Mid-market</label><label for="s3">Small business</label></nav>
+    <section class="panel p0" aria-label="Portfolio">
+    <div class="metrics">
+      <div>September ARR<strong>$19.05M</strong><small>Budget $20.43M</small></div>
+      <div>Variance to budget<strong class="neg">-$1,374,036</strong><small>-6.7% vs. plan</small></div>
+      <div>Net retention<strong>94.5%</strong><small>Gross retention 84.6% | 12 months</small></div>
+      <div>December outlook<strong>$19.70M</strong><small>-$2.00M vs. year-end plan</small></div>
+    </div>
+    <div class="pair">
+      <article><h2>Annual recurring revenue</h2>
+       <p class="legend"><b>- Actual</b> &nbsp;&nbsp; <em>- - Budget</em> &nbsp; | &nbsp; Month-end, USD</p><svg viewBox="0 0 516 199" role="img" aria-label="Monthly ARR against budget in 2026"><path d="M62 161.0 H497" stroke="#dde5e7"/><text x="54" y="165.0" text-anchor="end">$17.06M</text><path d="M62 113.66666666666666 H497" stroke="#dde5e7"/><text x="54" y="117.66666666666666" text-anchor="end">$18.31M</text><path d="M62 66.33333333333333 H497" stroke="#dde5e7"/><text x="54" y="70.33333333333333" text-anchor="end">$19.56M</text><path d="M62 19.0 H497" stroke="#dde5e7"/><text x="54" y="23.0" text-anchor="end">$20.81M</text><text x="67" y="187" text-anchor="middle">Jan</text><text x="120" y="187" text-anchor="middle">Feb</text><text x="173" y="187" text-anchor="middle">Mar</text><text x="226" y="187" text-anchor="middle">Apr</text><text x="279" y="187" text-anchor="middle">May</text><text x="332" y="187" text-anchor="middle">Jun</text><text x="385" y="187" text-anchor="middle">Jul</text><text x="438" y="187" text-anchor="middle">Aug</text><text x="491" y="187" text-anchor="middle">Sep</text><polyline fill="none" stroke="#b7762d" stroke-width="3" stroke-dasharray="6 5" points="67,146.34920634920638 120,134.04752640380616 173,118.18526360231603 226,104.11077721003093 279,90.1510605288671 332,74.73744296176007 385,62.15813826060409 438,49.07575209844623 491,33.65079365079362"/><circle cx="491" cy="33.65079365079362" r="4" fill="#b7762d"/><polyline fill="none" stroke="#006c6b" stroke-width="3" stroke-dasharray="none" points="67,144.58683351242342 120,133.46868786075981 173,128.738179767588 226,117.5891869208404 279,110.32557974900811 332,110.1509301886062 385,97.32031157456018 438,93.7719768694595 491,85.5933874552099"/><circle cx="491" cy="85.5933874552099" r="4" fill="#006c6b"/></svg></article>
+      <article><h2>What explains the September gap?</h2><p>January-September movements, annualized</p>
+       <div class="driver"><span>New business</span><div class="track"><i class="neg" style="width:10.27%"></i></div><b class="neg">-$208,920</b></div><div class="driver"><span>Expansion</span><div class="track"><i class="neg" style="width:5.20%"></i></div><b class="neg">-$105,852</b></div><div class="driver"><span>Contraction</span><div class="track"><i class="neg" style="width:3.06%"></i></div><b class="neg">-$62,172</b></div><div class="driver"><span>Churn</span><div class="track"><i class="neg" style="width:49.00%"></i></div><b class="neg">-$997,092</b></div><div class="sum"><span>Net impact on ARR</span><b class="neg">-$1,374,036</b></div>
+      </article>
+    </div>
+    <div class="pair">
+     <article><h2>From contracts to revenue</h2>
+      <p>September close | monthly dollars</p>
+      <div class="line">Recurring subscription revenue <b>$1,587,603</b></div>
+      <div class="line">Service credits <b>-$5,348</b></div>
+      <div class="line">Implementation services <b>$50,959</b></div>
+      <div class="sum">Reported revenue <b>$1,633,214</b></div>
+      <small>Contract MRR less recurring GL &nbsp; $0</small>
+     </article>
+     <article><h2>Which forecast should guide Q4?</h2>
+      <p>December exit ARR | prior three quarters tested</p>
+      <div class="line">Approved plan <b>$21,699,072</b></div>
+      <div class="line">Renewal model | WAPE 2.42% <b>$19,854,746</b></div>
+      <div class="line">Prior-quarter trend | WAPE 2.08% <b>$19,700,856</b></div>
+      <div class="sum">Planning case vs. plan <b>-$1,998,216</b></div>
+      <small>The portfolio uses the prior-quarter trend across all segments.</small>
+     </article>
+    </div>
+    <article class="queue"><h2>Q4 renewal priorities <span>216 accounts</span></h2>
+     <p>Top 15 in this view represent $148,512 of estimated churn exposure, or
+        26.8% of the total. Actual losses and recoveries remain uncertain.</p>
+     <div class="scroll"><table><thead><tr><th>Account</th><th>Segment</th><th>Due</th>
+     <th>Usage</th><th>ARR due</th><th>Loss rate</th><th>Exposure</th></tr></thead>
+     <tbody><tr><td>PW-01026</td><td>Mid-market</td><td>Dec</td>
+            <td>45%</td><td>$68,880</td>
+            <td>30.36%</td><td>$20,915</td></tr><tr><td>PW-01011</td><td>Enterprise</td><td>Nov</td>
+            <td>35%</td><td>$68,400</td>
+            <td>25.96%</td><td>$17,756</td></tr><tr><td>PW-01006</td><td>Mid-market</td><td>Nov</td>
+            <td>49%</td><td>$49,200</td>
+            <td>30.36%</td><td>$14,939</td></tr><tr><td>PW-00498</td><td>Enterprise</td><td>Oct</td>
+            <td>70%</td><td>$267,492</td>
+            <td>4.49%</td><td>$12,015</td></tr><tr><td>PW-00371</td><td>Mid-market</td><td>Dec</td>
+            <td>62%</td><td>$44,472</td>
+            <td>20.44%</td><td>$9,092</td></tr></tbody></table>
+     <details><summary>Show the remaining 10 priority accounts</summary><table>
+     <thead><tr><th>Account</th><th>Segment</th><th>Due</th><th>Usage</th><th>ARR due</th><th>Loss rate</th><th>Exposure</th></tr></thead>
+     <tbody><tr><td>PW-00494</td><td>Enterprise</td><td>Dec</td>
+            <td>74%</td><td>$177,552</td>
+            <td>4.49%</td><td>$7,975</td></tr><tr><td>PW-00401</td><td>Mid-market</td><td>Dec</td>
+            <td>49%</td><td>$25,740</td>
+            <td>30.36%</td><td>$7,816</td></tr><tr><td>PW-00389</td><td>Mid-market</td><td>Oct</td>
+            <td>43%</td><td>$25,560</td>
+            <td>30.36%</td><td>$7,761</td></tr><tr><td>PW-01025</td><td>Mid-market</td><td>Dec</td>
+            <td>55%</td><td>$36,900</td>
+            <td>20.44%</td><td>$7,544</td></tr><tr><td>PW-00750</td><td>Mid-market</td><td>Dec</td>
+            <td>46%</td><td>$24,276</td>
+            <td>30.36%</td><td>$7,371</td></tr><tr><td>PW-01028</td><td>Mid-market</td><td>Dec</td>
+            <td>38%</td><td>$24,240</td>
+            <td>30.36%</td><td>$7,360</td></tr><tr><td>PW-00755</td><td>Mid-market</td><td>Dec</td>
+            <td>57%</td><td>$35,184</td>
+            <td>20.44%</td><td>$7,193</td></tr><tr><td>PW-00754</td><td>Mid-market</td><td>Dec</td>
+            <td>33%</td><td>$23,244</td>
+            <td>30.36%</td><td>$7,058</td></tr><tr><td>PW-00723</td><td>Mid-market</td><td>Nov</td>
+            <td>66%</td><td>$33,552</td>
+            <td>20.44%</td><td>$6,859</td></tr><tr><td>PW-00351</td><td>Mid-market</td><td>Nov</td>
+            <td>70%</td><td>$33,540</td>
+            <td>20.44%</td><td>$6,857</td></tr></tbody></table></details></div>
+     <p><b>Historical check</b> &nbsp; With 15 reviews each quarter, the exposure ranking flagged 21.4% of subsequently lost ARR across Q1-Q3. Ranking by size flagged 9.6%. These figures measure identification only.</p>
+     <small>Loss rates combine past results by segment and usage with an allowance for small samples.
+     Full ranking in renewal_queue.csv.</small>
+    </article>
+    </section>
+    <section class="panel p1" aria-label="Enterprise">
+    <div class="metrics">
+      <div>September ARR<strong>$10.64M</strong><small>Budget $10.17M</small></div>
+      <div>Variance to budget<strong class="pos">$466,380</strong><small>+4.6% vs. plan</small></div>
+      <div>Net retention<strong>110.7%</strong><small>Gross retention 96.8% | 12 months</small></div>
+      <div>December outlook<strong>$11.41M</strong><small>$0.58M vs. year-end plan</small></div>
+    </div>
+    <div class="pair">
+      <article><h2>Annual recurring revenue</h2>
+       <p class="legend"><b>- Actual</b> &nbsp;&nbsp; <em>- - Budget</em> &nbsp; | &nbsp; Month-end, USD</p><svg viewBox="0 0 516 199" role="img" aria-label="Monthly ARR against budget in 2026"><path d="M62 161.0 H497" stroke="#dde5e7"/><text x="54" y="165.0" text-anchor="end">$8.41M</text><path d="M62 113.66666666666671 H497" stroke="#dde5e7"/><text x="54" y="117.66666666666671" text-anchor="end">$9.24M</text><path d="M62 66.3333333333333 H497" stroke="#dde5e7"/><text x="54" y="70.3333333333333" text-anchor="end">$10.07M</text><path d="M62 19.0 H497" stroke="#dde5e7"/><text x="54" y="23.0" text-anchor="end">$10.90M</text><text x="67" y="187" text-anchor="middle">Jan</text><text x="120" y="187" text-anchor="middle">Feb</text><text x="173" y="187" text-anchor="middle">Mar</text><text x="226" y="187" text-anchor="middle">Apr</text><text x="279" y="187" text-anchor="middle">May</text><text x="332" y="187" text-anchor="middle">Jun</text><text x="385" y="187" text-anchor="middle">Jul</text><text x="438" y="187" text-anchor="middle">Aug</text><text x="491" y="187" text-anchor="middle">Sep</text><polyline fill="none" stroke="#b7762d" stroke-width="3" stroke-dasharray="6 5" points="67,146.34920634920636 120,136.85514541079615 173,125.39408100544625 226,114.0076436024968 279,103.37843064592231 332,92.02827976707582 385,81.83587440253318 438,71.96593984652816 491,60.259770240633756"/><circle cx="491" cy="60.259770240633756" r="4" fill="#b7762d"/><polyline fill="none" stroke="#006c6b" stroke-width="3" stroke-dasharray="none" points="67,136.78051840839572 120,121.87497281885734 173,113.631769984902 226,98.20315072716247 279,84.61761303329402 332,77.69099483801774 385,56.40381356614567 438,44.9886208044731 491,33.650793650793645"/><circle cx="491" cy="33.650793650793645" r="4" fill="#006c6b"/></svg></article>
+      <article><h2>What explains the September gap?</h2><p>January-September movements, annualized</p>
+       <div class="driver"><span>New business</span><div class="track"><i class="pos" style="width:49.00%"></i></div><b class="pos">$235,500</b></div><div class="driver"><span>Expansion</span><div class="track"><i class="pos" style="width:25.29%"></i></div><b class="pos">$121,536</b></div><div class="driver"><span>Contraction</span><div class="track"><i class="pos" style="width:5.02%"></i></div><b class="pos">$24,132</b></div><div class="driver"><span>Churn</span><div class="track"><i class="pos" style="width:17.73%"></i></div><b class="pos">$85,212</b></div><div class="sum"><span>Net impact on ARR</span><b class="pos">$466,380</b></div>
+      </article>
+    </div>
+    <div class="pair">
+     <article><h2>From contracts to revenue</h2>
+      <p>September close | monthly dollars</p>
+      <div class="line">Recurring subscription revenue <b>$886,693</b></div>
+      <div class="line">Service credits <b>-$2,842</b></div>
+      <div class="line">Implementation services <b>$20,649</b></div>
+      <div class="sum">Reported revenue <b>$904,500</b></div>
+      <small>Contract MRR less recurring GL &nbsp; $0</small>
+     </article>
+     <article><h2>Which forecast should guide Q4?</h2>
+      <p>December exit ARR | prior three quarters tested</p>
+      <div class="line">Approved plan <b>$10,828,632</b></div>
+      <div class="line">Renewal model | WAPE 0.84% <b>$11,366,685</b></div>
+      <div class="line">Prior-quarter trend | WAPE 1.22% <b>$11,412,216</b></div>
+      <div class="sum">Planning case vs. plan <b>$583,584</b></div>
+      <small>The portfolio uses the prior-quarter trend across all segments.</small>
+     </article>
+    </div>
+    <article class="queue"><h2>Q4 renewal priorities <span>27 accounts</span></h2>
+     <p>Top 15 in this view represent $83,174 of estimated churn exposure, or
+        88.2% of the total. Actual losses and recoveries remain uncertain.</p>
+     <div class="scroll"><table><thead><tr><th>Account</th><th>Segment</th><th>Due</th>
+     <th>Usage</th><th>ARR due</th><th>Loss rate</th><th>Exposure</th></tr></thead>
+     <tbody><tr><td>PW-01011</td><td>Enterprise</td><td>Nov</td>
+            <td>35%</td><td>$68,400</td>
+            <td>25.96%</td><td>$17,756</td></tr><tr><td>PW-00498</td><td>Enterprise</td><td>Oct</td>
+            <td>70%</td><td>$267,492</td>
+            <td>4.49%</td><td>$12,015</td></tr><tr><td>PW-00494</td><td>Enterprise</td><td>Dec</td>
+            <td>74%</td><td>$177,552</td>
+            <td>4.49%</td><td>$7,975</td></tr><tr><td>PW-00456</td><td>Enterprise</td><td>Nov</td>
+            <td>59%</td><td>$137,160</td>
+            <td>4.49%</td><td>$6,161</td></tr><tr><td>PW-00479</td><td>Enterprise</td><td>Nov</td>
+            <td>51%</td><td>$136,356</td>
+            <td>4.49%</td><td>$6,125</td></tr></tbody></table>
+     <details><summary>Show the remaining 10 priority accounts</summary><table>
+     <thead><tr><th>Account</th><th>Segment</th><th>Due</th><th>Usage</th><th>ARR due</th><th>Loss rate</th><th>Exposure</th></tr></thead>
+     <tbody><tr><td>PW-00733</td><td>Enterprise</td><td>Nov</td>
+            <td>66%</td><td>$117,984</td>
+            <td>4.49%</td><td>$5,300</td></tr><tr><td>PW-00988</td><td>Enterprise</td><td>Oct</td>
+            <td>53%</td><td>$93,000</td>
+            <td>4.49%</td><td>$4,177</td></tr><tr><td>PW-00443</td><td>Enterprise</td><td>Oct</td>
+            <td>67%</td><td>$88,908</td>
+            <td>4.49%</td><td>$3,993</td></tr><tr><td>PW-01010</td><td>Enterprise</td><td>Nov</td>
+            <td>72%</td><td>$76,380</td>
+            <td>4.49%</td><td>$3,431</td></tr><tr><td>PW-00457</td><td>Enterprise</td><td>Dec</td>
+            <td>57%</td><td>$67,680</td>
+            <td>4.49%</td><td>$3,040</td></tr><tr><td>PW-00449</td><td>Enterprise</td><td>Oct</td>
+            <td>52%</td><td>$66,588</td>
+            <td>4.49%</td><td>$2,991</td></tr><tr><td>PW-00492</td><td>Enterprise</td><td>Nov</td>
+            <td>62%</td><td>$64,872</td>
+            <td>4.49%</td><td>$2,914</td></tr><tr><td>PW-00756</td><td>Enterprise</td><td>Dec</td>
+            <td>71%</td><td>$55,716</td>
+            <td>4.49%</td><td>$2,503</td></tr><tr><td>PW-00707</td><td>Enterprise</td><td>Oct</td>
+            <td>58%</td><td>$55,032</td>
+            <td>4.49%</td><td>$2,472</td></tr><tr><td>PW-00459</td><td>Enterprise</td><td>Nov</td>
+            <td>57%</td><td>$51,696</td>
+            <td>4.49%</td><td>$2,322</td></tr></tbody></table></details></div>
+     
+     <small>Loss rates combine past results by segment and usage with an allowance for small samples.
+     Full ranking in renewal_queue.csv.</small>
+    </article>
+    </section>
+    <section class="panel p2" aria-label="Mid-market">
+    <div class="metrics">
+      <div>September ARR<strong>$5.39M</strong><small>Budget $7.11M</small></div>
+      <div>Variance to budget<strong class="neg">-$1,723,296</strong><small>-24.2% vs. plan</small></div>
+      <div>Net retention<strong>73.4%</strong><small>Gross retention 69.1% | 12 months</small></div>
+      <div>December outlook<strong>$5.12M</strong><small>-$2.43M vs. year-end plan</small></div>
+    </div>
+    <div class="pair">
+      <article><h2>Annual recurring revenue</h2>
+       <p class="legend"><b>- Actual</b> &nbsp;&nbsp; <em>- - Budget</em> &nbsp; | &nbsp; Month-end, USD</p><svg viewBox="0 0 516 199" role="img" aria-label="Monthly ARR against budget in 2026"><path d="M62 161.0 H497" stroke="#dde5e7"/><text x="54" y="165.0" text-anchor="end">$5.16M</text><path d="M62 113.66666666666666 H497" stroke="#dde5e7"/><text x="54" y="117.66666666666666" text-anchor="end">$5.89M</text><path d="M62 66.33333333333333 H497" stroke="#dde5e7"/><text x="54" y="70.33333333333333" text-anchor="end">$6.61M</text><path d="M62 19.0 H497" stroke="#dde5e7"/><text x="54" y="23.0" text-anchor="end">$7.33M</text><text x="67" y="187" text-anchor="middle">Jan</text><text x="120" y="187" text-anchor="middle">Feb</text><text x="173" y="187" text-anchor="middle">Mar</text><text x="226" y="187" text-anchor="middle">Apr</text><text x="279" y="187" text-anchor="middle">May</text><text x="332" y="187" text-anchor="middle">Jun</text><text x="385" y="187" text-anchor="middle">Jul</text><text x="438" y="187" text-anchor="middle">Aug</text><text x="491" y="187" text-anchor="middle">Sep</text><polyline fill="none" stroke="#b7762d" stroke-width="3" stroke-dasharray="6 5" points="67,103.06161481917707 120,95.52160068900083 173,85.22863385600839 226,77.08513608031741 279,68.51786565367982 332,58.74833652102329 385,51.39038767792043 438,43.249244194734715 491,33.65079365079366"/><circle cx="491" cy="33.65079365079366" r="4" fill="#b7762d"/><polyline fill="none" stroke="#006c6b" stroke-width="3" stroke-dasharray="none" points="67,111.97810530076141 120,112.4207122917501 173,113.16859254425407 226,114.31434823014678 279,118.39904572677119 332,129.03495450136305 385,134.35016221406948 438,144.69884730301976 491,146.34920634920633"/><circle cx="491" cy="146.34920634920633" r="4" fill="#006c6b"/></svg></article>
+      <article><h2>What explains the September gap?</h2><p>January-September movements, annualized</p>
+       <div class="driver"><span>New business</span><div class="track"><i class="neg" style="width:14.49%"></i></div><b class="neg">-$308,880</b></div><div class="driver"><span>Expansion</span><div class="track"><i class="neg" style="width:12.54%"></i></div><b class="neg">-$267,420</b></div><div class="driver"><span>Contraction</span><div class="track"><i class="neg" style="width:4.80%"></i></div><b class="neg">-$102,360</b></div><div class="driver"><span>Churn</span><div class="track"><i class="neg" style="width:49.00%"></i></div><b class="neg">-$1,044,636</b></div><div class="sum"><span>Net impact on ARR</span><b class="neg">-$1,723,296</b></div>
+      </article>
+    </div>
+    <div class="pair">
+     <article><h2>From contracts to revenue</h2>
+      <p>September close | monthly dollars</p>
+      <div class="line">Recurring subscription revenue <b>$448,948</b></div>
+      <div class="line">Service credits <b>-$1,514</b></div>
+      <div class="line">Implementation services <b>$19,128</b></div>
+      <div class="sum">Reported revenue <b>$466,562</b></div>
+      <small>Contract MRR less recurring GL &nbsp; $0</small>
+     </article>
+     <article><h2>Which forecast should guide Q4?</h2>
+      <p>December exit ARR | prior three quarters tested</p>
+      <div class="line">Approved plan <b>$7,549,608</b></div>
+      <div class="line">Renewal model | WAPE 5.74% <b>$5,357,311</b></div>
+      <div class="line">Prior-quarter trend | WAPE 4.20% <b>$5,122,620</b></div>
+      <div class="sum">Planning case vs. plan <b>-$2,426,988</b></div>
+      <small>The portfolio uses the prior-quarter trend across all segments.</small>
+     </article>
+    </div>
+    <article class="queue"><h2>Q4 renewal priorities <span>71 accounts</span></h2>
+     <p>Top 15 in this view represent $130,988 of estimated churn exposure, or
+        39.2% of the total. Actual losses and recoveries remain uncertain.</p>
+     <div class="scroll"><table><thead><tr><th>Account</th><th>Segment</th><th>Due</th>
+     <th>Usage</th><th>ARR due</th><th>Loss rate</th><th>Exposure</th></tr></thead>
+     <tbody><tr><td>PW-01026</td><td>Mid-market</td><td>Dec</td>
+            <td>45%</td><td>$68,880</td>
+            <td>30.36%</td><td>$20,915</td></tr><tr><td>PW-01006</td><td>Mid-market</td><td>Nov</td>
+            <td>49%</td><td>$49,200</td>
+            <td>30.36%</td><td>$14,939</td></tr><tr><td>PW-00371</td><td>Mid-market</td><td>Dec</td>
+            <td>62%</td><td>$44,472</td>
+            <td>20.44%</td><td>$9,092</td></tr><tr><td>PW-00401</td><td>Mid-market</td><td>Dec</td>
+            <td>49%</td><td>$25,740</td>
+            <td>30.36%</td><td>$7,816</td></tr><tr><td>PW-00389</td><td>Mid-market</td><td>Oct</td>
+            <td>43%</td><td>$25,560</td>
+            <td>30.36%</td><td>$7,761</td></tr></tbody></table>
+     <details><summary>Show the remaining 10 priority accounts</summary><table>
+     <thead><tr><th>Account</th><th>Segment</th><th>Due</th><th>Usage</th><th>ARR due</th><th>Loss rate</th><th>Exposure</th></tr></thead>
+     <tbody><tr><td>PW-01025</td><td>Mid-market</td><td>Dec</td>
+            <td>55%</td><td>$36,900</td>
+            <td>20.44%</td><td>$7,544</td></tr><tr><td>PW-00750</td><td>Mid-market</td><td>Dec</td>
+            <td>46%</td><td>$24,276</td>
+            <td>30.36%</td><td>$7,371</td></tr><tr><td>PW-01028</td><td>Mid-market</td><td>Dec</td>
+            <td>38%</td><td>$24,240</td>
+            <td>30.36%</td><td>$7,360</td></tr><tr><td>PW-00755</td><td>Mid-market</td><td>Dec</td>
+            <td>57%</td><td>$35,184</td>
+            <td>20.44%</td><td>$7,193</td></tr><tr><td>PW-00754</td><td>Mid-market</td><td>Dec</td>
+            <td>33%</td><td>$23,244</td>
+            <td>30.36%</td><td>$7,058</td></tr><tr><td>PW-00723</td><td>Mid-market</td><td>Nov</td>
+            <td>66%</td><td>$33,552</td>
+            <td>20.44%</td><td>$6,859</td></tr><tr><td>PW-00351</td><td>Mid-market</td><td>Nov</td>
+            <td>70%</td><td>$33,540</td>
+            <td>20.44%</td><td>$6,857</td></tr><tr><td>PW-00986</td><td>Mid-market</td><td>Oct</td>
+            <td>69%</td><td>$33,060</td>
+            <td>20.44%</td><td>$6,759</td></tr><tr><td>PW-01009</td><td>Mid-market</td><td>Nov</td>
+            <td>38%</td><td>$22,200</td>
+            <td>30.36%</td><td>$6,741</td></tr><tr><td>PW-00984</td><td>Mid-market</td><td>Oct</td>
+            <td>34%</td><td>$22,140</td>
+            <td>30.36%</td><td>$6,723</td></tr></tbody></table></details></div>
+     
+     <small>Loss rates combine past results by segment and usage with an allowance for small samples.
+     Full ranking in renewal_queue.csv.</small>
+    </article>
+    </section>
+    <section class="panel p3" aria-label="Small business">
+    <div class="metrics">
+      <div>September ARR<strong>$3.02M</strong><small>Budget $3.14M</small></div>
+      <div>Variance to budget<strong class="neg">-$117,120</strong><small>-3.7% vs. plan</small></div>
+      <div>Net retention<strong>90.0%</strong><small>Gross retention 80.4% | 12 months</small></div>
+      <div>December outlook<strong>$3.17M</strong><small>-$0.15M vs. year-end plan</small></div>
+    </div>
+    <div class="pair">
+      <article><h2>Annual recurring revenue</h2>
+       <p class="legend"><b>- Actual</b> &nbsp;&nbsp; <em>- - Budget</em> &nbsp; | &nbsp; Month-end, USD</p><svg viewBox="0 0 516 199" role="img" aria-label="Monthly ARR against budget in 2026"><path d="M62 161.0 H497" stroke="#dde5e7"/><text x="54" y="165.0" text-anchor="end">$2.68M</text><path d="M62 113.66666666666663 H497" stroke="#dde5e7"/><text x="54" y="117.66666666666663" text-anchor="end">$2.85M</text><path d="M62 66.33333333333337 H497" stroke="#dde5e7"/><text x="54" y="70.33333333333337" text-anchor="end">$3.02M</text><path d="M62 19.0 H497" stroke="#dde5e7"/><text x="54" y="23.0" text-anchor="end">$3.19M</text><text x="67" y="187" text-anchor="middle">Jan</text><text x="120" y="187" text-anchor="middle">Feb</text><text x="173" y="187" text-anchor="middle">Mar</text><text x="226" y="187" text-anchor="middle">Apr</text><text x="279" y="187" text-anchor="middle">May</text><text x="332" y="187" text-anchor="middle">Jun</text><text x="385" y="187" text-anchor="middle">Jul</text><text x="438" y="187" text-anchor="middle">Aug</text><text x="491" y="187" text-anchor="middle">Sep</text><polyline fill="none" stroke="#b7762d" stroke-width="3" stroke-dasharray="6 5" points="67,146.34920634920633 120,134.35994348679782 173,117.53943223514534 226,104.31602894632914 279,90.06252978160465 332,73.76858511188614 385,62.358545489604964 438,49.033119925539054 491,33.65079365079369"/><circle cx="491" cy="33.65079365079369" r="4" fill="#b7762d"/><polyline fill="none" stroke="#006c6b" stroke-width="3" stroke-dasharray="none" points="67,142.16629306396854 120,131.29927522930674 173,133.46807133864718 226,121.94284527656797 279,117.4209547542102 332,104.84588656940016 385,91.7969084608496 438,77.52695409043967 491,65.77135514876434"/><circle cx="491" cy="65.77135514876434" r="4" fill="#006c6b"/></svg></article>
+      <article><h2>What explains the September gap?</h2><p>January-September movements, annualized</p>
+       <div class="driver"><span>New business</span><div class="track"><i class="neg" style="width:49.00%"></i></div><b class="neg">-$135,540</b></div><div class="driver"><span>Expansion</span><div class="track"><i class="pos" style="width:14.47%"></i></div><b class="pos">$40,032</b></div><div class="driver"><span>Contraction</span><div class="track"><i class="pos" style="width:5.80%"></i></div><b class="pos">$16,056</b></div><div class="driver"><span>Churn</span><div class="track"><i class="neg" style="width:13.62%"></i></div><b class="neg">-$37,668</b></div><div class="sum"><span>Net impact on ARR</span><b class="neg">-$117,120</b></div>
+      </article>
+    </div>
+    <div class="pair">
+     <article><h2>From contracts to revenue</h2>
+      <p>September close | monthly dollars</p>
+      <div class="line">Recurring subscription revenue <b>$251,962</b></div>
+      <div class="line">Service credits <b>-$992</b></div>
+      <div class="line">Implementation services <b>$11,182</b></div>
+      <div class="sum">Reported revenue <b>$262,152</b></div>
+      <small>Contract MRR less recurring GL &nbsp; $0</small>
+     </article>
+     <article><h2>Which forecast should guide Q4?</h2>
+      <p>December exit ARR | prior three quarters tested</p>
+      <div class="line">Approved plan <b>$3,320,832</b></div>
+      <div class="line">Renewal model | WAPE 1.33% <b>$3,130,750</b></div>
+      <div class="line">Prior-quarter trend | WAPE 0.87% <b>$3,166,020</b></div>
+      <div class="sum">Planning case vs. plan <b>-$154,812</b></div>
+      <small>The portfolio uses the prior-quarter trend across all segments.</small>
+     </article>
+    </div>
+    <article class="queue"><h2>Q4 renewal priorities <span>118 accounts</span></h2>
+     <p>Top 15 in this view represent $33,455 of estimated churn exposure, or
+        26.7% of the total. Actual losses and recoveries remain uncertain.</p>
+     <div class="scroll"><table><thead><tr><th>Account</th><th>Segment</th><th>Due</th>
+     <th>Usage</th><th>ARR due</th><th>Loss rate</th><th>Exposure</th></tr></thead>
+     <tbody><tr><td>PW-00696</td><td>Small business</td><td>Oct</td>
+            <td>57%</td><td>$15,240</td>
+            <td>21.53%</td><td>$3,281</td></tr><tr><td>PW-00135</td><td>Small business</td><td>Oct</td>
+            <td>45%</td><td>$7,740</td>
+            <td>35.90%</td><td>$2,779</td></tr><tr><td>PW-00749</td><td>Small business</td><td>Dec</td>
+            <td>49%</td><td>$7,692</td>
+            <td>35.90%</td><td>$2,761</td></tr><tr><td>PW-00225</td><td>Small business</td><td>Dec</td>
+            <td>49%</td><td>$7,524</td>
+            <td>35.90%</td><td>$2,701</td></tr><tr><td>PW-00082</td><td>Small business</td><td>Dec</td>
+            <td>53%</td><td>$11,520</td>
+            <td>21.53%</td><td>$2,480</td></tr></tbody></table>
+     <details><summary>Show the remaining 10 priority accounts</summary><table>
+     <thead><tr><th>Account</th><th>Segment</th><th>Due</th><th>Usage</th><th>ARR due</th><th>Loss rate</th><th>Exposure</th></tr></thead>
+     <tbody><tr><td>PW-00968</td><td>Small business</td><td>Oct</td>
+            <td>45%</td><td>$6,240</td>
+            <td>35.90%</td><td>$2,240</td></tr><tr><td>PW-00971</td><td>Small business</td><td>Oct</td>
+            <td>60%</td><td>$9,960</td>
+            <td>21.53%</td><td>$2,144</td></tr><tr><td>PW-00721</td><td>Small business</td><td>Nov</td>
+            <td>49%</td><td>$5,796</td>
+            <td>35.90%</td><td>$2,081</td></tr><tr><td>PW-00097</td><td>Small business</td><td>Oct</td>
+            <td>66%</td><td>$9,144</td>
+            <td>21.53%</td><td>$1,968</td></tr><tr><td>PW-00025</td><td>Small business</td><td>Nov</td>
+            <td>57%</td><td>$9,048</td>
+            <td>21.53%</td><td>$1,948</td></tr><tr><td>PW-01023</td><td>Small business</td><td>Dec</td>
+            <td>46%</td><td>$5,340</td>
+            <td>35.90%</td><td>$1,917</td></tr><tr><td>PW-00748</td><td>Small business</td><td>Dec</td>
+            <td>53%</td><td>$8,772</td>
+            <td>21.53%</td><td>$1,888</td></tr><tr><td>PW-00189</td><td>Small business</td><td>Dec</td>
+            <td>61%</td><td>$8,328</td>
+            <td>21.53%</td><td>$1,793</td></tr><tr><td>PW-01003</td><td>Small business</td><td>Nov</td>
+            <td>55%</td><td>$8,100</td>
+            <td>21.53%</td><td>$1,744</td></tr><tr><td>PW-00165</td><td>Small business</td><td>Nov</td>
+            <td>54%</td><td>$8,040</td>
+            <td>21.53%</td><td>$1,731</td></tr></tbody></table></details></div>
+     
+     <small>Loss rates combine past results by segment and usage with an allowance for small samples.
+     Full ranking in renewal_queue.csv.</small>
+    </article>
+    </section>
+    <footer>Divya Pradip Patil &nbsp; / &nbsp; FP&amp;A portfolio &nbsp; | &nbsp; ARR equals 12 times closing subscription MRR.
+    WAPE is the sum of absolute segment forecast errors divided by total actual ARR across the test windows.</footer>
+    </main></body></html>

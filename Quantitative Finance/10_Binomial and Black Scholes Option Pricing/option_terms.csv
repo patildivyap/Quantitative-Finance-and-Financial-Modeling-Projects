@@ -1,4 +1,0 @@
-name,spot,strike,years,rate,dividend,vol
-ATM,100,100,1,0.04,0,0.25
-OTM,100,115,0.50,0.04,0.01,0.30
-High yield,100,80,1,0.04,0.08,0.22

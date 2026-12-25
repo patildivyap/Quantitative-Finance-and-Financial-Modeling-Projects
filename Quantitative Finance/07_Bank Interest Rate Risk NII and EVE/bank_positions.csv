@@ -1,0 +1,5 @@
+product,side,balance,rate,term,reset,beta
+Fixed loans,Asset,6000000,0.065,60,60,0
+Floating loans,Asset,4000000,0.06,36,3,1
+Retail deposits,Funding,6000000,0.025,24,1,0.30
+Term funding,Funding,3200000,0.04,12,12,0

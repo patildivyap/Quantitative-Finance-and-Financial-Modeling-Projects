@@ -1,0 +1,4 @@
+segment,sep_plan,new_sales,expansion,contraction,churn,sep_actual,variance,residual
+Enterprise,10173936,235500,121536,24132,85212,10640316,466380,0
+Mid-market,7110672,-308880,-267420,-102360,-1044636,5387376,-1723296,0
+Small business,3140664,-135540,40032,16056,-37668,3023544,-117120,0
